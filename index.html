@@ -74,7 +74,7 @@ footer{text-align:center;font-size:.8rem;opacity:.8;padding:14px 0 30px}
 
 </main>
 <script>
-var n=0,lines=["Thank you for your service, queen 👑","A Jimmy somewhere just felt a sparkle.","Another Jimmy saved. The glitter fund thanks you!","You’re a hero. Heels optional, bows mandatory."];
+var n=0,lines=["A Jimmy somewhere just felt a sparkle.","Another Jimmy saved. The glitter fund thanks you!","You’re a hero. Heels optional, bows mandatory."];
 document.getElementById('pledge').addEventListener('click',function(e){
   n++;
   document.getElementById('msg').textContent=lines[n%lines.length]+" ("+n+" pledge"+(n>1?"s":"")+" today)";
